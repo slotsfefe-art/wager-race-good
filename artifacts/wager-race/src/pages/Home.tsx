@@ -13,24 +13,30 @@ interface Player {
 
 // Generate static player data
 const generatePlayers = (): Player[] => {
-  const players: Player[] = [];
-  const baseNames = ['RAC', 'KIL', 'JON', 'WIN', 'BET', 'GAM', 'PRO', 'MAX', 'VIP', 'HGH'];
-  
-  let currentWager = 2500000; // Start at 2.5M
-  
+  const baseNames = ['RAC', 'KIL', 'JON', 'WIN', 'BET', 'GAM', 'PRO', 'MAX', 'VIP', 'HGH', 'SHA', 'DAN', 'LUC', 'ACE', 'ZEN', 'TOP', 'BIG', 'RYN', 'STK', 'FLX'];
   const prizes = [2500, 1000, 500, 250, 200, 150, 125, 100, 100, 75];
 
-  for (let i = 1; i <= 100; i++) {
-    const baseName = baseNames[Math.floor(Math.random() * baseNames.length)];
-    // Add some random variation to wagers to make it look organic
-    const drop = i < 10 ? (Math.random() * 200000 + 50000) : (Math.random() * 30000 + 5000);
-    currentWager = Math.max(currentWager - drop, 10000);
+  // Manually defined top 10 with big, distinct gaps
+  const top10Wagers = [698450, 521300, 389700, 274100, 198600, 141200, 97800, 64300, 38900, 21500];
 
+  const players: Player[] = top10Wagers.map((wager, i) => ({
+    rank: i + 1,
+    username: `${baseNames[i]}***`,
+    wagerVolume: wager,
+    prize: prizes[i],
+  }));
+
+  // Ranks 11–100: drop sharply then taper off, each with noticeable differences
+  let current = 17200;
+  for (let i = 11; i <= 100; i++) {
+    const baseName = baseNames[Math.floor((i * 7) % baseNames.length)];
+    // Drops get smaller as rank increases, but still clearly different from each other
+    const drop = Math.round((Math.random() * 800 + 400) * ((101 - i) / 10));
+    current = Math.max(current - drop, 800);
     players.push({
       rank: i,
       username: `${baseName}***`,
-      wagerVolume: currentWager,
-      prize: i <= 10 ? prizes[i - 1] : undefined,
+      wagerVolume: current,
     });
   }
 
