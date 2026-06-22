@@ -1,0 +1,139 @@
+Build a completely new Wager Race website from scratch. Do not reuse any existing backend, API server, TypeScript configuration, or deployment files from the current project. Create a clean project that compiles and deploys successfully on Replit and Vercel with zero TypeScript errors.
+
+Requirements
+
+Create a professional dark-themed casino-style Wager Race landing page.
+
+Branding
+Streamer: RACKS7
+Casino: Peergame
+Referral URL:
+https://peergame.com?campaignCode=1a578adc
+Twitch Channel:
+https://twitch.tv/racks7
+Hero Section
+
+Main headline:
+
+THE ULTIMATE HIGH STAKES BATTLE
+
+Subtitle:
+
+Compete against the stream. Wager on Peergame. Climb the leaderboard and claim your share of the monthly prize pool.
+
+Primary CTA button:
+
+Join Race
+
+The button must link to:
+
+https://peergame.com?campaignCode=1a578adc
+
+Display referral code:
+
+Use Code: 1A578ADC
+
+How It Works
+
+Create 3 cards:
+
+1. Register
+
+Sign up on Peergame using the referral link.
+Use code 1A578ADC.
+
+2. Wager
+
+Play casino games on Peergame.
+Every wager counts toward your leaderboard position.
+
+3. Win Prizes
+
+Finish in the Top 10.
+Receive your share of the monthly prize pool.
+Prize Pool
+
+Total Prize Pool:
+
+$5,000
+
+Distribute prizes among 10 winners:
+
+Rank	Prize
+#1	$2,500
+#2	$1,000
+#3	$500
+#4	$250
+#5	$200
+#6	$150
+#7	$125
+#8	$100
+#9	$100
+#10	$75
+Leaderboard
+
+Create a leaderboard showing:
+
+Top 100 players
+Rank
+Username
+Wager Volume
+Prize
+
+Privacy requirement:
+
+Player names must be partially hidden.
+
+Examples:
+
+RAC***
+KIL***
+SHA***
+DAN***
+LUC***
+
+Only show the first 3 letters followed by "***".
+
+Generate 100 sample players.
+
+Twitch Section
+
+Create a dedicated Twitch section.
+
+Title:
+
+Follow the Race Live on Twitch
+
+Button:
+
+Watch on Twitch
+
+Link:
+
+https://twitch.tv/racks7
+
+Design
+Black background
+Gold accents
+Modern casino style
+Responsive desktop/mobile layout
+Professional leaderboard table
+Smooth animations
+Premium appearance similar to Stake/Shuffle/BC.Game promotions
+Technical Requirements
+Build from scratch.
+Remove any existing API server.
+Remove TypeScript build errors.
+No Express backend required.
+No database required.
+Use static mock leaderboard data.
+Must deploy successfully on Vercel.
+
+Must run successfully with:
+
+npm run build
+Must produce zero TypeScript errors.
+Must produce zero ESLint errors.
+Verify build succeeds before finishing.
+
+Before making any changes, delete the current broken deployment configuration and rebuild the project cleanly from scratch.
